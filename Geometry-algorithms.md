@@ -1,6 +1,9 @@
 D - Distance
+
 C - Closest point(s)
+
 I - Intersection
+
 <table>
 <tr>
 <td><b>2D</b></td>
