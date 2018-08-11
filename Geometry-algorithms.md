@@ -56,6 +56,7 @@ I - Intersection
 <td>Ray</td>
 <td>Segment</td>
 <td>Sphere</td>
+<td>Circle3</td>
 </tr>
 <tr>
 <td>Point</td>
@@ -63,6 +64,7 @@ I - Intersection
 <td>D, C, I</td>
 <td>D, C, I</td>
 <td>D, C, I</td>
+<td>-</td>
 </tr>
 <tr>
 <td>Line</td>
@@ -70,6 +72,7 @@ I - Intersection
 <td>-</td>
 <td>-</td>
 <td>D, C, I</td>
+<td>-</td>
 </tr>
 <tr>
 <td>Ray</td>
@@ -77,6 +80,7 @@ I - Intersection
 <td>-</td>
 <td>-</td>
 <td>D, C, I</td>
+<td>-</td>
 </tr>
 <tr>
 <td>Segment</td>
@@ -84,6 +88,7 @@ I - Intersection
 <td></td>
 <td>-</td>
 <td>D, C, I</td>
+<td>-</td>
 </tr>
 <tr>
 <td>Sphere</td>
@@ -91,5 +96,14 @@ I - Intersection
 <td></td>
 <td></td>
 <td>D, C</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Circle3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>-</td>
 </tr>
 </table>
