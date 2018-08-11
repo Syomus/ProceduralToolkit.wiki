@@ -10,7 +10,7 @@ I - Intersection
 <td>Line</td>
 <td>Ray</td>
 <td>Segment</td>
-<td>Circle</td>
+<td>Circle2</td>
 </tr>
 <tr>
 <td>Point</td>
@@ -41,7 +41,7 @@ I - Intersection
 <td>D, C, I</td>
 </tr>
 <tr>
-<td>Circle</td>
+<td>Circle2</td>
 <td></td>
 <td></td>
 <td></td>
