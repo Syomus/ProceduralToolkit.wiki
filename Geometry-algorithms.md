@@ -95,7 +95,7 @@ I - Intersection
 <td></td>
 <td></td>
 <td></td>
-<td>D, C</td>
+<td>D, C, I</td>
 <td>-</td>
 </tr>
 <tr>
